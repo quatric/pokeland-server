@@ -406,3 +406,11 @@ mirrors DragaliaAPI's approach deliberately.
   (Ambrella engine library), `caviar` (Firebase project)
 
 This is a preservation project for a game whose servers were shut down in 2020.
+
+
+---
+
+## Contact
+
+- Email: quatricsoftware@gmail.com
+- Discord: https://discord.gg/GDsUqK498S
