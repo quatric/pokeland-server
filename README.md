@@ -416,3 +416,7 @@ This is a preservation project for a game whose servers were shut down in 2020.
 
 - Email: quatricsoftware@gmail.com
 - Discord: https://discord.gg/GDsUqK498S
+
+---
+
+More open-source projects from [quatric software](https://quatricsoftware.com/).
